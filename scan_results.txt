@@ -1,5 +1,5 @@
-# Nmap 7.993 scan initiated Thu Dec 10 12:38:21 2026 as: nmap -sS -sV -oN scan_results.txt -oX scan_results.xml 192.168.1.0/24
-Nmap scan report for gpon.net (192.168.1.1)
+# Nmap 7.993 scan initiated Thu Dec 10 12:38:21 2026 as: nmap -sS -sV -oN scan_results.txt -oX scan_results.xml [SUBNET_RANGE]/24
+Nmap scan report for gpon.net ([GATEWAY_IP])
 Host is up (0.0066s latency).
 Not shown: 996 closed tcp ports (reset)
 PORT    STATE    SERVICE        VERSION
@@ -11,77 +11,77 @@ PORT    STATE    SERVICE        VERSION
 SF-Port80-TCP:V=7.993%I=7%D=12/10%Time=6B1A5092%P=i686-pc-windows-windows%
 SF:r(GetRequest,21FD1,"HTTP/1\.0\x20200\x20OK\r\nConnection:\x20close\r\nC
 SF:ache-Control:\x20no-cache,no-store\r\nPragma:\x20no-cache\r\nContent-Le
-SF:ngth:\x20154287\r\nSet-Cookie:\x20SID=70412ef62cc729f49b797ceee58705361
-SF:c21ceb4801aca7683a8442886776393;\x20PATH=/;\x20HttpOnly;\x20SameSite=st
-SF:rict\r\nSet-Cookie:\x20_TESTCOOKIESUPPORT=1;\x20PATH=/;\x20HttpOnly;\x2
-SF:0SameSite=strict\r\nServer:\x20\r\nAccept-Ranges:\x20bytes\r\nX-Content
-SF:-Type-Options:\x20nosniff\r\nX-XSS-Protection:\x201;\x20mode=block\r\nC
-SF:ontent-Security-Policy:\x20frame-ancestors\x20'self'\x20\r\nX-Frame-Opt
-SF:ions:\x20SAMEORIGIN\r\nContent-Type:\x20text/html;\x20charset=utf-8\r\n
-SF:\r\n<!DOCTYPE\x20HTML\x20PUBLIC\x20\"-//W3C//DTD\x20HTML\x204\.01\x20Tr
-SF:ansitional//EN\"\x20\"http://www\.w3\.org/TR/html4/transitional\.dtd\">
-SF:\n<html\x20xmlns=\"http://www\.w3\.org/1999/xhtml\">\n<head>\n<meta\x20
-SF:http-equiv=\"Content-Type\"\x20content=\"text/html;\x20charset=utf-8\"\
-SF:x20/>\n<meta\x20http-equiv=\"X-UA-Compatible\"\x20content=\"IE=edge\">\
-SF:n\n<link\x20rel=\"shortcut\x20icon\"\x20href=\"/img/favicon\.ico\"\x20/
-SF:>\n\n<title>&#70;&#54;&#55;&#48;&#76;</title>\n<s")%r(HTTPOptions,5C7,"
-SF:HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\nContent-T
-SF:ype:\x20text/html;\x20charset=iso-8859-1\r\nX-Content-Type-Options:\x20
-SF:nosniff\r\nX-XSS-Protection:\x201;\x20mode=block\r\nX-Frame-Options:\x2
-SF:0SAMEORIGIN\r\nContent-Security-Policy:\x20frame-ancestors\x20'self';\x
-SF:20\r\nCache-Control:\x20no-cache,no-store\r\nPragma:\x20no-cache\r\n\r\
-SF:n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x
-SF:20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\
-SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<htm
-SF:l>\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x2
+SF:ngth:\x20154287\r\nSet-Cookie:\x20SID=[REDACTED_SESSION_TOKEN];\x20PATH
+SF:=/;\x20HttpOnly;\x20SameSite=strict\r\nSet-Cookie:\x20_TESTCOOKIESUPPOR
+SF:T=1;\x20PATH=/;\x20HttpOnly;\x20SameSite=strict\r\nServer:\x20\r\nAccep
+SF:t-Ranges:\x20bytes\r\nX-Content-Type-Options:\x20nosniff\r\nX-XSS-Prote
+SF:ction:\x201;\x20mode=block\r\nContent-Security-Policy:\x20frame-ancesto
+SF:rs\x20'self'\x20\r\nX-Frame-Options:\x20SAMEORIGIN\r\nContent-Type:\x20t
+SF:ext/html;\x20charset=utf-8\r\n\r\n<!DOCTYPE\x20HTML\x20PUBLIC\x20\"-//
+SF:W3C//DTD\x20HTML\x204\.01\x20Transitional//EN\"\x20\"http://www\.w3\.or
+SF:g/TR/html4/transitional\.dtd\">\n<html\x20xmlns=\"http://www\.w3\.org/1
+SF:999/xhtml\">\n<head>\n<meta\x20http-equiv=\"Content-Type\"\x20content=\
+SF:"text/html;\x20charset=utf-8\"\x20/>\n<meta\x20http-equiv=\"X-UA-Compat
+SF:ible\"\x20content=\"IE=edge\">\n\n<link\x20rel=\"shortcut\x20icon\"\x20
+SF:href=\"/img/favicon\.ico\"\x20/>\n\n<title>&#70;&#54;&#55;&#48;&#76;</t
+SF:itle>\n<s")%r(HTTPOptions,5C7,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nCo
+SF:nnection:\x20close\r\nContent-Type:\x20text/html;\x20charset=iso-8859-1\
+SF:r\nX-Content-Type-Options:\x20nosniff\r\nX-XSS-Protection:\x201;\x20mod
+SF:e=block\r\nX-Frame-Options:\x20SAMEORIGIN\r\nContent-Security-Policy:\x
+SF:20frame-ancestors\x20'self';\x20\r\nCache-Control:\x20no-cache,no-store
+SF:\r\nPragma:\x20no-cache\r\n\r\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x2
 SF:0\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x
-SF:20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<
-SF:head><title>400\x20Bad\x20Request</title></head>\n\x20\x20\x20\x20\x20\
+SF:20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20<html>\n\x20\x20\x20\x20\x20\x20\x20\x20\x20
+SF:\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x
+SF:20\x20\x20\x20\x20\x20\x20\x20<head><title>400\x20Bad\x20Request</title
+SF:></head>\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\
 SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20
 SF:\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x2
-SF:0\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<body\x20bgcolor=\"#FFFFFF
-SF:\"\x20text=\"#000000\"\x20link=\"#2020ff\"\x20vlink=\"#4040cc\">\n\x20\
+SF:0\x20<body\x20bgcolor=\"#FFFFFF\"\x20text=\"#000000\"\x20link=\"#2020ff
+SF:\"\x20vlink=\"#4040cc\">\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\
 SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20
 SF:\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x2
-SF:0\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<h2>400\x2
-SF:0Bad\x20Request</h2>\nYour\x20request\x20has\x20bad\x20syntax\x20or\x20
-SF:is\x20inherently\x20impossible\x20to\x20satisfy\.\n<div\x20style=\"disp
-SF:lay:none\">\n<ajax_response_xml_root>\n<IF_ERRORSTR>SessionTimeout</IF_
-SF:ERRORSTR>\n<IF_ERRORPARAM>SUCC</IF_ERRORPARAM>\n<IF_ERRORTYPE>SUCC</IF_
-SF:ERRORTYPE>\n</ajax_response_xml_roo");
-MAC Address: 30:CC:21:F8:91:28 (zte)
+SF:0\x20\x20\x20\x20\x20<h2>400\x20Bad\x20Request</h2>\nYour\x20request\
+SF:x20has\x20bad\x20syntax\x20or\x20is\x20inherently\x20impossible\x20to\x2
+SF:0satisfy\.\n<div\x20style=\"display:none\">\n<ajax_response_xml_root>\n
+SF:<IF_ERRORSTR>SessionTimeout</IF_ERRORSTR>\n<IF_ERRORPARAM>SUCC</IF_ERR
+SF:ORPARAM>\n<IF_ERRORTYPE>SUCC</IF_ERRORTYPE>\n</ajax_response_xml_roo")
+;
+MAC Address: [REDACTED_MAC] (zte)
 
-Nmap scan report for 192.168.1.4 (192.168.1.4)
+Nmap scan report for [CLIENT_IP_1] ([CLIENT_IP_1])
 Host is up (0.016s latency).
-All 1000 scanned ports on 192.168.1.4 (192.168.1.4) are in ignored states.
+All 1000 scanned ports on [CLIENT_IP_1] ([CLIENT_IP_1]) are in ignored states.
 Not shown: 1000 closed tcp ports (reset)
-MAC Address: 0E:0A:30:F2:2B:16 (Unknown)
+MAC Address: [REDACTED_MAC] (Unknown)
 
-Nmap scan report for 192.168.1.6 (192.168.1.6)
+Nmap scan report for [CLIENT_IP_2] ([CLIENT_IP_2])
 Host is up (0.11s latency).
-All 1000 scanned ports on 192.168.1.6 (192.168.1.6) are in ignored states.
+All 1000 scanned ports on [CLIENT_IP_2] ([CLIENT_IP_2]) are in ignored states.
 Not shown: 1000 closed tcp ports (reset)
-MAC Address: 1C:E8:9E:8F:9E:C1 (Sjit)
+MAC Address: [REDACTED_MAC] (Sjit)
 
-Nmap scan report for 192.168.1.7 (192.168.1.7)
+Nmap scan report for [CLIENT_IP_3] ([CLIENT_IP_3])
 Host is up (0.013s latency).
-All 1000 scanned ports on 192.168.1.7 (192.168.1.7) are in ignored states.
+All 1000 scanned ports on [CLIENT_IP_3] ([CLIENT_IP_3]) are in ignored states.
 Not shown: 1000 closed tcp ports (reset)
-MAC Address: 6C:24:A6:1E:62:D7 (vivo Mobile Communication)
+MAC Address: [REDACTED_MAC] (vivo Mobile Communication)
 
-Nmap scan report for 192.168.1.13 (192.168.1.13)
+Nmap scan report for [CLIENT_IP_4] ([CLIENT_IP_4])
 Host is up (0.0084s latency).
-All 1000 scanned ports on 192.168.1.13 (192.168.1.13) are in ignored states.
+All 1000 scanned ports on [CLIENT_IP_4] ([CLIENT_IP_4]) are in ignored states.
 Not shown: 1000 closed tcp ports (reset)
-MAC Address: 4A:EA:CB:C7:2B:39 (Unknown)
+MAC Address: [REDACTED_MAC] (Unknown)
 
-Nmap scan report for 192.168.1.16 (192.168.1.16)
+Nmap scan report for [CLIENT_IP_5] ([CLIENT_IP_5])
 Host is up (0.0068s latency).
-All 1000 scanned ports on 192.168.1.16 (192.168.1.16) are in ignored states.
+All 1000 scanned ports on [CLIENT_IP_5] ([CLIENT_IP_5]) are in ignored states.
 Not shown: 1000 closed tcp ports (reset)
-MAC Address: 9A:82:17:59:92:2B (Unknown)
+MAC Address: [REDACTED_MAC] (Unknown)
 
-Nmap scan report for 192.168.1.19 (192.168.1.19)
+Nmap scan report for [WORKSTATION_IP] ([WORKSTATION_IP])
 Host is up (0.00082s latency).
 Not shown: 992 closed tcp ports (reset)
 PORT     STATE SERVICE       VERSION
