@@ -1,0 +1,99 @@
+# Nmap 7.993 scan initiated Thu Dec 10 12:38:21 2026 as: nmap -sS -sV -oN scan_results.txt -oX scan_results.xml 192.168.1.0/24
+Nmap scan report for gpon.net (192.168.1.1)
+Host is up (0.0066s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT    STATE    SERVICE        VERSION
+23/tcp  filtered telnet
+53/tcp  open     domain         PowerDNS Recursor 4.8.8
+80/tcp  open     http
+443/tcp open     ssl/tcpwrapped
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port80-TCP:V=7.993%I=7%D=12/10%Time=6B1A5092%P=i686-pc-windows-windows%
+SF:r(GetRequest,21FD1,"HTTP/1\.0\x20200\x20OK\r\nConnection:\x20close\r\nC
+SF:ache-Control:\x20no-cache,no-store\r\nPragma:\x20no-cache\r\nContent-Le
+SF:ngth:\x20154287\r\nSet-Cookie:\x20SID=70412ef62cc729f49b797ceee58705361
+SF:c21ceb4801aca7683a8442886776393;\x20PATH=/;\x20HttpOnly;\x20SameSite=st
+SF:rict\r\nSet-Cookie:\x20_TESTCOOKIESUPPORT=1;\x20PATH=/;\x20HttpOnly;\x2
+SF:0SameSite=strict\r\nServer:\x20\r\nAccept-Ranges:\x20bytes\r\nX-Content
+SF:-Type-Options:\x20nosniff\r\nX-XSS-Protection:\x201;\x20mode=block\r\nC
+SF:ontent-Security-Policy:\x20frame-ancestors\x20'self'\x20\r\nX-Frame-Opt
+SF:ions:\x20SAMEORIGIN\r\nContent-Type:\x20text/html;\x20charset=utf-8\r\n
+SF:\r\n<!DOCTYPE\x20HTML\x20PUBLIC\x20\"-//W3C//DTD\x20HTML\x204\.01\x20Tr
+SF:ansitional//EN\"\x20\"http://www\.w3\.org/TR/html4/transitional\.dtd\">
+SF:\n<html\x20xmlns=\"http://www\.w3\.org/1999/xhtml\">\n<head>\n<meta\x20
+SF:http-equiv=\"Content-Type\"\x20content=\"text/html;\x20charset=utf-8\"\
+SF:x20/>\n<meta\x20http-equiv=\"X-UA-Compatible\"\x20content=\"IE=edge\">\
+SF:n\n<link\x20rel=\"shortcut\x20icon\"\x20href=\"/img/favicon\.ico\"\x20/
+SF:>\n\n<title>&#70;&#54;&#55;&#48;&#76;</title>\n<s")%r(HTTPOptions,5C7,"
+SF:HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\nContent-T
+SF:ype:\x20text/html;\x20charset=iso-8859-1\r\nX-Content-Type-Options:\x20
+SF:nosniff\r\nX-XSS-Protection:\x201;\x20mode=block\r\nX-Frame-Options:\x2
+SF:0SAMEORIGIN\r\nContent-Security-Policy:\x20frame-ancestors\x20'self';\x
+SF:20\r\nCache-Control:\x20no-cache,no-store\r\nPragma:\x20no-cache\r\n\r\
+SF:n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x
+SF:20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<htm
+SF:l>\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x
+SF:20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<
+SF:head><title>400\x20Bad\x20Request</title></head>\n\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20
+SF:\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<body\x20bgcolor=\"#FFFFFF
+SF:\"\x20text=\"#000000\"\x20link=\"#2020ff\"\x20vlink=\"#4040cc\">\n\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20
+SF:\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<h2>400\x2
+SF:0Bad\x20Request</h2>\nYour\x20request\x20has\x20bad\x20syntax\x20or\x20
+SF:is\x20inherently\x20impossible\x20to\x20satisfy\.\n<div\x20style=\"disp
+SF:lay:none\">\n<ajax_response_xml_root>\n<IF_ERRORSTR>SessionTimeout</IF_
+SF:ERRORSTR>\n<IF_ERRORPARAM>SUCC</IF_ERRORPARAM>\n<IF_ERRORTYPE>SUCC</IF_
+SF:ERRORTYPE>\n</ajax_response_xml_roo");
+MAC Address: 30:CC:21:F8:91:28 (zte)
+
+Nmap scan report for 192.168.1.4 (192.168.1.4)
+Host is up (0.016s latency).
+All 1000 scanned ports on 192.168.1.4 (192.168.1.4) are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 0E:0A:30:F2:2B:16 (Unknown)
+
+Nmap scan report for 192.168.1.6 (192.168.1.6)
+Host is up (0.11s latency).
+All 1000 scanned ports on 192.168.1.6 (192.168.1.6) are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 1C:E8:9E:8F:9E:C1 (Sjit)
+
+Nmap scan report for 192.168.1.7 (192.168.1.7)
+Host is up (0.013s latency).
+All 1000 scanned ports on 192.168.1.7 (192.168.1.7) are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 6C:24:A6:1E:62:D7 (vivo Mobile Communication)
+
+Nmap scan report for 192.168.1.13 (192.168.1.13)
+Host is up (0.0084s latency).
+All 1000 scanned ports on 192.168.1.13 (192.168.1.13) are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 4A:EA:CB:C7:2B:39 (Unknown)
+
+Nmap scan report for 192.168.1.16 (192.168.1.16)
+Host is up (0.0068s latency).
+All 1000 scanned ports on 192.168.1.16 (192.168.1.16) are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 9A:82:17:59:92:2B (Unknown)
+
+Nmap scan report for 192.168.1.19 (192.168.1.19)
+Host is up (0.00082s latency).
+Not shown: 992 closed tcp ports (reset)
+PORT     STATE SERVICE       VERSION
+135/tcp  open  msrpc         Microsoft Windows RPC
+139/tcp  open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp  open  microsoft-ds?
+1521/tcp open  oracle-tns    Oracle TNS listener 11.2.0.2.0 (unauthorized)
+5432/tcp open  postgresql    PostgreSQL DB
+8080/tcp open  http          Oracle XML DB Enterprise Edition httpd
+8081/tcp open  http          Apache httpd
+8090/tcp open  tcpwrapped
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec 10 12:41:26 2026 -- 256 IP addresses (7 hosts up) scanned in 185.58 seconds
